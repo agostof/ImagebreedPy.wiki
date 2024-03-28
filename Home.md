@@ -83,6 +83,6 @@ Contains frontend static files and templates.
 
 - **Adding New Features**: Choose the relevant module for the new feature. If it's image-related, `image_processing/` is likely the place.
 - **Bug Fixes and Improvements**: Find the module where the issue resides and follow the project's guidelines for making changes.
-- **UI Enhancements**: Work within `site_root(front_end)/` for frontend adjustments.
+- **UI Enhancements**: Work within `site_root` for frontend adjustments. ⛔️ This will need a good amount of work.
 
 Contributors should maintain the existing structure for consistency and readability of the codebase.
