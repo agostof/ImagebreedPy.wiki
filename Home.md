@@ -63,7 +63,7 @@ Houses data models for various aspects of the application. There are database mo
 
 Defines the application's web routes.
 
-- **`api.py`**, **`images.py`**, etc.: Routers for different application functionalities.
+- **`api.py`**, **`images.py`**, etc.: Routers for different application functionalities (e.g. `/api/drone_imagery`, `/api/drone_imagery/brighten_image`).
 
 ### `services/`
 
@@ -75,7 +75,7 @@ Implements the business logic of the application.
 
 Contains frontend static files and templates.
 
-- **`index.html`**: Basic frontend file.
+- **`several_files`**: Static files used for Imagebreed.org.
 
 ## Development Guidelines
 
