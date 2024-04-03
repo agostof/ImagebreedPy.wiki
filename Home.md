@@ -17,7 +17,7 @@ Working around the challenges called for separating the image management and ana
 
 Due to the strong dependencies of ImageBreed (legacy) with the BreedBase codebase (ImageBreed is a fork), making the necessary modifications was not trivial. Additionally, image analysis in ImageBreed relied on Python pipelines. These pipelines were initiated by web app workflows and communicated with a Perl+PostgreSQL backend.
 
-Given the strong reliance on Python for image analysis, the existing facilities for creating APIs in this language, and the available expertise, we decided to focus on developing a more Python-centric codebase. This approach aims to streamline the development process and make it easier to integrate and leverage the wealth of image processing, machine learning, computer vision, and AI libraries available in Python. 
+Given the strong reliance on Python for [image analysis](https://github.com/solgenomics/DroneImageScripts), the existing facilities for creating APIs in this language, and the available expertise, we decided to focus on developing a more Python-centric codebase. This approach aims to streamline the development process and make it easier to integrate and leverage the wealth of image processing, machine learning, computer vision, and AI libraries available in Python. 
 
 # Project Structure
 
